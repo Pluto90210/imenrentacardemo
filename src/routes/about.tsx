@@ -1,8 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Cog, MessageCircle, Plane, Truck } from "lucide-react";
-import cover from "@/assets/cover-bizerte.jpg.asset.json";
-import virtusReal from "@/assets/virtus-real.jpg.asset.json";
-import swiftReal from "@/assets/swift-real.jpg.asset.json";
 import { l, useLang } from "@/i18n";
 import { ui } from "@/i18n/ui";
 import { site } from "@/content/site";
@@ -80,7 +77,7 @@ function AboutPage() {
         <div className="container-site grid gap-12 lg:grid-cols-2 lg:items-center">
           <Reveal>
             <img
-              src={cover.url}
+              src="/images/cover-bizerte.jpg"
               alt={t(c.alt1)}
               width={1170}
               height={540}
@@ -137,8 +134,8 @@ function AboutPage() {
           <SectionHeading eyebrow={t(c.photosEyebrow)} title={t(c.photosTitle)} />
           <ul className="mt-10 grid gap-5 sm:grid-cols-2">
             {[
-              { src: swiftReal.url, alt: c.alt3, w: 590, h: 444 },
-              { src: virtusReal.url, alt: c.alt2, w: 443, h: 590 },
+              { src: "/images/swift-real.jpg", alt: c.alt3, w: 590, h: 444 },
+              { src: "/images/virtus-real.jpg", alt: c.alt2, w: 443, h: 590 },
             ].map((p) => (
               <li key={p.src}>
                 <figure className="overflow-hidden rounded-3xl border border-border bg-card shadow-card">

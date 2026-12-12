@@ -1,12 +1,4 @@
 import { l, type L } from "@/i18n";
-import rio from "@/assets/rio.jpg.asset.json";
-import i20 from "@/assets/i20.jpg.asset.json";
-import clio from "@/assets/clio.jpg.asset.json";
-import picanto from "@/assets/picanto.jpg.asset.json";
-import virtus from "@/assets/virtus.jpg.asset.json";
-import virtusReal from "@/assets/virtus-real.jpg.asset.json";
-import swift from "@/assets/swift.jpg.asset.json";
-import swiftReal from "@/assets/swift-real.jpg.asset.json";
 
 /*
  * Fleet catalogue. Only the six models the agency has publicly advertised.
@@ -78,7 +70,7 @@ export const vehicles: Vehicle[] = [
     pricing: noPricing,
     images: [
       {
-        src: rio.url,
+        src: "/images/rio.jpg",
         width: 590,
         height: 400,
         kind: "catalogue",
@@ -111,7 +103,7 @@ export const vehicles: Vehicle[] = [
     pricing: noPricing,
     images: [
       {
-        src: i20.url,
+        src: "/images/i20.jpg",
         width: 680,
         height: 468,
         kind: "promo",
@@ -144,7 +136,7 @@ export const vehicles: Vehicle[] = [
     pricing: noPricing,
     images: [
       {
-        src: clio.url,
+        src: "/images/clio.jpg",
         width: 590,
         height: 313,
         kind: "catalogue",
@@ -177,7 +169,7 @@ export const vehicles: Vehicle[] = [
     pricing: noPricing,
     images: [
       {
-        src: picanto.url,
+        src: "/images/picanto.jpg",
         width: 590,
         height: 313,
         kind: "catalogue",
@@ -210,14 +202,14 @@ export const vehicles: Vehicle[] = [
     pricing: noPricing,
     images: [
       {
-        src: virtus.url,
+        src: "/images/virtus.jpg",
         width: 590,
         height: 313,
         kind: "catalogue",
         alt: l("Volkswagen Virtus grise, vue trois quarts avant", "Silver Volkswagen Virtus, front three-quarter view", "فولكسفاغن فيرتوس فضية، منظر أمامي جانبي"),
       },
       {
-        src: virtusReal.url,
+        src: "/images/virtus-real.jpg",
         width: 443,
         height: 590,
         kind: "real",
@@ -250,14 +242,14 @@ export const vehicles: Vehicle[] = [
     pricing: noPricing,
     images: [
       {
-        src: swift.url,
+        src: "/images/swift.jpg",
         width: 590,
         height: 340,
         kind: "catalogue",
         alt: l("Suzuki Swift blanche, vue trois quarts avant", "White Suzuki Swift, front three-quarter view", "سوزوكي سويفت بيضاء، منظر أمامي جانبي"),
       },
       {
-        src: swiftReal.url,
+        src: "/images/swift-real.jpg",
         width: 590,
         height: 444,
         kind: "real",

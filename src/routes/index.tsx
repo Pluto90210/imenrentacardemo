@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarCheck, Car, CheckCircle2, Clock, Cog, MapPin, MessageCircle, Plane, Truck } from "lucide-react";
-import cover from "@/assets/cover-bizerte.jpg.asset.json";
 import { l, useLang } from "@/i18n";
 import { ui } from "@/i18n/ui";
 import { site } from "@/content/site";
@@ -171,7 +170,7 @@ function Index() {
           <figure className="hero-in relative [animation-delay:150ms]">
             <div aria-hidden="true" className="absolute -end-4 -bottom-4 h-full w-full rounded-[2rem] border-2 border-primary" />
             <img
-              src={cover.url}
+              src="/images/cover-bizerte.jpg"
               alt={t(c.coverAlt)}
               width={1170}
               height={540}

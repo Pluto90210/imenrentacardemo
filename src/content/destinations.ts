@@ -1,12 +1,4 @@
 import { l, type L } from "@/i18n";
-import bizerte from "@/assets/d-bizerte.jpg.asset.json";
-import corniche from "@/assets/d-corniche.jpg.asset.json";
-import capblanc from "@/assets/d-capblanc.jpg.asset.json";
-import ichkeul from "@/assets/d-ichkeul.jpg.asset.json";
-import ghar from "@/assets/d-ghar.jpg.asset.json";
-import tunis from "@/assets/d-tunis.jpg.asset.json";
-import sidibou from "@/assets/d-sidibou.jpg.asset.json";
-import tabarka from "@/assets/d-tabarka.jpg.asset.json";
 
 /* Authentic photographs from Wikimedia Commons; `credit` and `source` must stay with each image. */
 export type Destination = {
@@ -40,7 +32,7 @@ export const destinations: Destination[] = [
     distanceKm: 0,
     tip: l("Garez-vous près de la marina et continuez à pied.", "Park near the marina and continue on foot.", "اركن قرب المارينا وواصل مشياً."),
     suited: cityCar,
-    image: bizerte.url,
+    image: "/images/d-bizerte.jpg",
     width: 1200,
     height: 675,
     credit: "Amin Smiri · CC0",
@@ -57,7 +49,7 @@ export const destinations: Destination[] = [
     distanceKm: null,
     tip: l("Idéale en fin de journée pour le coucher du soleil.", "Best late in the day for the sunset.", "مثالية آخر النهار لمشاهدة الغروب."),
     suited: anyCar,
-    image: corniche.url,
+    image: "/images/d-corniche.jpg",
     width: 1200,
     height: 884,
     credit: "Ijgjnx · CC BY-SA 4.0",
@@ -74,7 +66,7 @@ export const destinations: Destination[] = [
     distanceKm: 10,
     tip: l("La fin de la route est étroite : roulez doucement.", "The last stretch is narrow: drive slowly.", "الجزء الأخير من الطريق ضيق: قُد ببطء."),
     suited: anyCar,
-    image: capblanc.url,
+    image: "/images/d-capblanc.jpg",
     width: 1200,
     height: 800,
     credit: "Smailtn · CC BY-SA 4.0",
@@ -91,7 +83,7 @@ export const destinations: Destination[] = [
     distanceKm: 30,
     tip: l("Partez tôt et emportez de l'eau ; peu de services sur place.", "Leave early and bring water; few services on site.", "انطلق باكراً وخذ معك الماء؛ الخدمات قليلة في عين المكان."),
     suited: roadCar,
-    image: ichkeul.url,
+    image: "/images/d-ichkeul.jpg",
     width: 1200,
     height: 736,
     credit: "Nouha Latiri · CC BY-SA 4.0",
@@ -108,7 +100,7 @@ export const destinations: Destination[] = [
     distanceKm: 40,
     tip: l("À combiner avec les plages de Sidi Ali El Mekki.", "Combine it with the beaches of Sidi Ali El Mekki.", "يمكن الجمع بينه وبين شواطئ سيدي علي المكي."),
     suited: anyCar,
-    image: ghar.url,
+    image: "/images/d-ghar.jpg",
     width: 1200,
     height: 900,
     credit: "Citizen59 · CC BY-SA 3.0",
@@ -125,7 +117,7 @@ export const destinations: Destination[] = [
     distanceKm: 65,
     tip: l("Autoroute à péage ; préférez un parking gardé en centre-ville.", "Toll motorway; choose an attended car park in the centre.", "طريق سيارة بمقابل؛ اختر مأوى محروساً وسط المدينة."),
     suited: cityCar,
-    image: tunis.url,
+    image: "/images/d-tunis.jpg",
     width: 1200,
     height: 797,
     credit: "Dennis G. Jarvis · CC BY-SA 2.0",
@@ -142,7 +134,7 @@ export const destinations: Destination[] = [
     distanceKm: 70,
     tip: l("Le village est piéton : utilisez les parkings à l'entrée.", "The village is pedestrian: use the car parks at the entrance.", "القرية للمترجلين: استعمل المآوي عند المدخل."),
     suited: cityCar,
-    image: sidibou.url,
+    image: "/images/d-sidibou.jpg",
     width: 1200,
     height: 1001,
     credit: "Mietek Ł · CC BY-SA 3.0",
@@ -159,7 +151,7 @@ export const destinations: Destination[] = [
     distanceKm: 150,
     tip: l("Route sinueuse par endroits : prévoyez la journée et roulez de jour.", "Winding in places: allow the whole day and drive in daylight.", "الطريق متعرجة في بعض المقاطع: خصّص يوماً كاملاً وقُد نهاراً."),
     suited: roadCar,
-    image: tabarka.url,
+    image: "/images/d-tabarka.jpg",
     width: 1200,
     height: 900,
     credit: "T-Houda86 · CC BY-SA 4.0",

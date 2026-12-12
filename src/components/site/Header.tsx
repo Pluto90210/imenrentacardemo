@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Menu, Phone, X } from "lucide-react";
-import logoMark from "@/assets/logo-mark.png.asset.json";
 import { LANGS, useLang } from "@/i18n";
 import { ui } from "@/i18n/ui";
 import { site } from "@/content/site";
@@ -20,7 +19,7 @@ const links = [
 export function Logo({ className }: { className?: string }) {
   return (
     <span className={cn("flex items-center gap-2.5", className)} dir="ltr">
-      <img src={logoMark.url} alt="" width={791} height={182} className="h-6 w-auto md:h-7" />
+      <img src="/images/logo-mark.png" alt="" width={791} height={182} className="h-6 w-auto md:h-7" />
       <span className="font-display text-[15px] leading-none font-extrabold tracking-tight md:text-lg">
         IMEN <span className="font-semibold opacity-80">RENT A CAR</span>
       </span>
