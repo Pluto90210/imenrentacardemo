@@ -1,8 +1,6 @@
 # Imenrentacardemo
 
-please , do something extra ordinary , three languages , ar eng , fr , inspire from succesfull car rentals websites , be a hero
 
-This project was built with [Lovable](https://lovable.dev).
 
 **Live app**: https://imenrentacardemo.lovable.app
 
