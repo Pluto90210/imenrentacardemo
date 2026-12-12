@@ -30,6 +30,18 @@
  */
 
 @theme inline {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-border: var(--ink-border);
+  --color-surface: var(--surface);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --shadow-card: var(--shadow-card);
+  --shadow-lift: var(--shadow-lift);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -73,26 +85,39 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --font-body: "Manrope", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Sora", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --radius: 0.9rem;
+  /* Brand: sampled from the agency logo — red #E63B34, charcoal #212121, white */
+  --background: oklch(0.985 0.003 70);
+  --foreground: oklch(0.245 0 0);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --card-foreground: oklch(0.245 0 0);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --popover-foreground: oklch(0.245 0 0);
+  --primary: oklch(0.615 0.212 27.5);
+  --primary-foreground: oklch(0.995 0 0);
+  --primary-soft: oklch(0.955 0.03 27);
+  --secondary: oklch(0.955 0.004 70);
+  --secondary-foreground: oklch(0.245 0 0);
+  --muted: oklch(0.955 0.004 70);
+  --muted-foreground: oklch(0.48 0.006 60);
+  --accent: oklch(0.955 0.03 27);
+  --accent-foreground: oklch(0.42 0.16 27.5);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.995 0 0);
+  --border: oklch(0.905 0.005 70);
+  --input: oklch(0.88 0.005 70);
+  --ring: oklch(0.615 0.212 27.5);
+  --surface: oklch(0.965 0.004 70);
+  --ink: oklch(0.185 0.004 30);
+  --ink-foreground: oklch(0.975 0.003 70);
+  --ink-muted: oklch(0.74 0.008 60);
+  --ink-border: oklch(1 0 0 / 12%);
+  --whatsapp: oklch(0.6 0.16 150);
+  --whatsapp-foreground: oklch(0.995 0 0);
+  --shadow-card: 0 1px 2px oklch(0.2 0 0 / 5%), 0 12px 32px -16px oklch(0.2 0 0 / 18%);
+  --shadow-lift: 0 2px 4px oklch(0.2 0 0 / 6%), 0 28px 60px -24px oklch(0.2 0 0 / 35%);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -149,8 +174,82 @@
     border-color: var(--color-border);
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
+  [dir="rtl"] {
+    --font-body: "IBM Plex Sans Arabic", "Manrope", ui-sans-serif, system-ui, sans-serif;
+    --font-heading: "IBM Plex Sans Arabic", "Sora", ui-sans-serif, system-ui, sans-serif;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
   }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+
+  [dir="rtl"] h1,
+  [dir="rtl"] h2,
+  [dir="rtl"] h3,
+  [dir="rtl"] h4 {
+    letter-spacing: 0;
+  }
+}
+
+@utility container-site {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (min-width: 768px) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  &[data-shown="true"] {
+    opacity: 1;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility hero-in {
+  animation: hero-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@layer base {
 }
